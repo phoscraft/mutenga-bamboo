@@ -4,11 +4,11 @@ import React from 'react'
 import Base from "../base"
 import MutengaStories from '../../components/stories/MutengaStories'
 import { BlogPost } from 'src/types/general'
-import { apiEndpoint } from 'src/global'
+import { fetchApi } from 'src/lib/api'
 
 
 type StoriesProp = {
-  posts: [BlogPost]
+  posts: BlogPost[]
 }
 
 
@@ -23,15 +23,14 @@ export default function Stories(props: StoriesProp) {
 }
 
 
-export async function getStaticProps({params} : any){
-  const res = await fetch(`${apiEndpoint}/posts`)
-  const posts = await res.json()
+export async function getStaticProps() {
+  const res = await fetchApi<{ data: BlogPost[] }>('/posts')
 
   return {
     props: {
-      posts: posts.data
-    }
+      posts: res?.data ?? []
+    },
+    // Re-check the API periodically, so stories appear once it is reachable
+    revalidate: 60
   }
-
-
 }

@@ -5,7 +5,7 @@ import React from 'react'
 import { BlogPost } from 'src/types/general'
 import Base from '../base'
 import { StoryDetail } from '@/components/stories/storyDetail'
-import { apiEndpoint } from 'src/global'
+import { fetchApi } from 'src/lib/api'
 
 export default function Story({post}: { post: BlogPost}) {
   return (
@@ -18,36 +18,26 @@ export default function Story({post}: { post: BlogPost}) {
 }
 
 export async function getStaticPaths() {
- 
-    // Call an outside API endpoint to get posts
-    const res = await fetch(`${apiEndpoint}/posts`)
-    const posts = await res.json()
+  // Pre-render the posts the API knows about; any other slug is rendered on first request
+  const res = await fetchApi<{ data: BlogPost[] }>('/posts')
+  const paths = (res?.data ?? []).map((post) => ({
+    params: { slug: post.slug },
+  }))
 
-    // console.log("Posts: ", posts)
-
-    // Get the ways we need to pre-render in light of posts
-    const paths = posts.data.map((post: BlogPost) => ({
-        params: { slug: post.slug },
-    }))
-
-    // console.log("Paths: ", paths)
- 
-    // We'll pre-render just these ways at assemble time.
-    return { paths, fallback:true }
- 
+  return { paths, fallback: 'blocking' }
 }
 
+export async function getStaticProps({ params }: { params: { slug: string } }) {
+  const res = await fetchApi<{ data: BlogPost }>(`/posts/${params.slug}`)
 
-export async function getStaticProps({params} : any){
-  const res = await fetch(`${apiEndpoint}/posts/${params.slug}`)
-  const post = await res.json()
+  if (!res?.data) {
+    return { notFound: true, revalidate: 60 }
+  }
 
   return {
     props: {
-      post: post.data
-    }
+      post: res.data
+    },
+    revalidate: 60
   }
-
-
 }
-
