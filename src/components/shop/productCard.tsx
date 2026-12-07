@@ -1,79 +1,36 @@
-import { Card, Image, Text, Group, Badge, Center, Button } from '@mantine/core';
-import classes from './productCard.module.css';
-
-
 import { Product } from 'src/types/general';
-
-
-
-
-
-function buyProduct(link:string){
-
-    window.location.href = link
-
-}
-
-
-
-
-function ProductIframe({link}: {link:string}){
-
-    return (
-        // <iframe 
-        // src={link} title="YouTube video player"  
-        // allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
-
-
-
-
-        <iframe className="object-cover object-center w-full h-full block" 
-        width="560" height="315"  
-        // width="100%" height="600rem" 
-        src={link} title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
- 
-    )
-
-}
-
-
-
+import { buttonClass } from '../ui';
 
 export function ProductCard(props: Product) {
-
   return (
-    <Card withBorder radius="md" className={classes.card}>
-      <Card.Section className={classes.imageSection}>
-        {props.image ? <Image src={props.image} h={180} alt="Tesla Model S" /> : <ProductIframe link={props.iframe} />}
-    
-      </Card.Section>
+    <div className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-gray-200/70 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-green-900/5">
+      <div className="aspect-[4/3] overflow-hidden bg-gray-50">
+        {props.image ? (
+          <img
+            src={props.image}
+            alt={props.name}
+            className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+          />
+        ) : (
+          <iframe
+            className="h-full w-full"
+            src={props.iframe}
+            title={props.name}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          />
+        )}
+      </div>
 
-      <Group justify="space-between" mt="md">
-        <div>
-          <Text fw={500}>{props.name}</Text>
-          {/* <Text fz="xs" c="dimmed">
-            Free recharge at any station
-          </Text> */}
+      <div className="flex flex-1 flex-col p-5">
+        <h3 className="font-semibold text-gray-900">{props.name}</h3>
+        <div className="mt-4 flex items-center justify-between gap-3">
+          <p className="text-xl font-bold tracking-tight text-gray-900">{props.price}</p>
+          <a href={props.link} className={buttonClass('primary', 'px-5 py-2.5')}>
+            Buy Now
+          </a>
         </div>
-        {/* <Badge variant="outline">25% off</Badge> */}
-      </Group>
-
-      <Card.Section className={classes.section}>
-        <Group gap={30}>
-          <div>
-            <Text fz="xl" fw={700} lh={1}>
-              {props.price}
-            </Text>
-            <Text fz="sm" c="dimmed" fw={500} lh={1} mt={3}>
-              
-            </Text>
-          </div>
-
-          <Button className="lg:mt-2 absolute right-4 lg:ml-3 xl:mt-0 mt-3 inline-flex text-white bg-green-500 border-0 py-2 px-6 focus:outline-hidden hover:bg-green-600 rounded-sm" radius="lg" onClick={()=> { buyProduct(props.link) }}>
-             Buy Now
-          </Button>
-        </Group>
-      </Card.Section>
-    </Card>
+      </div>
+    </div>
   );
 }
