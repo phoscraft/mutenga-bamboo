@@ -57,7 +57,59 @@
   --color-gray-950: oklch(14.5% 0 none);
 }
 
+/* Site typeface, set on <html> by _app.tsx (next/font) */
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-gray-900 antialiased;
+  }
+
+  /* Minimal reset (Tailwind's full preflight stays off): remove browser default
+     margins and list styling so spacing comes only from utility classes. */
+  h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd {
+    margin: 0;
+  }
+
+  ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  button {
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+
+  img, svg, video, iframe {
+    display: block;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  iframe {
+    border: 0;
+  }
+
+  ::selection {
+    @apply bg-green-200 text-green-950;
+  }
+
   /* Preflight is disabled, so links would get the browser default blue underline.
      Next's <Link> always renders an <a>, so reset it the way preflight would.
      Markdown story content keeps normal link styling. */
