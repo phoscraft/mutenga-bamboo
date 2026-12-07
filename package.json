@@ -22,7 +22,7 @@
     "@mantine/hooks": "^9.9.0",
     "@tabler/icons-react": "^3.55.0",
     "@tailwindcss/typography": "^0.5.20",
-    "axios": "^0.24.0",
+    "axios": "^1.22.0",
     "dayjs": "^1.11.23",
     "next": "^16.5.1",
     "react": "^19.3.1",
