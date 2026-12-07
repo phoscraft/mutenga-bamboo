@@ -1,54 +1,31 @@
-import { IconHeart } from '@tabler/icons-react';
-import {
-  Card,
-  Image,
-  Text,
-  Group,
-  Badge,
-  Button,
-  Title,
-} from '@mantine/core';
-import classes from './storyCard.module.css';
 import Link from 'next/link';
-
-
+import { ArrowRightIcon } from '../ui';
 
 interface BadgeCardProps {
   id: number;
-  slug:string;
+  slug: string;
   image: string;
   title: string;
 }
 
-export function StoryCard({ id, slug, image, title }: BadgeCardProps) {
-
-  let threeDots = title.length > 60 ? "..." : ""
-
+export function StoryCard({ slug, image, title }: BadgeCardProps) {
   return (
-    <Link href={`/stories/${slug}`}>
-      <Card withBorder radius="md" p="md" className={classes.card}>
-      <Card.Section>
-        <Image src={image} alt={title} h={180} />
-      </Card.Section>
-
-      <Card.Section className={classes.section} mt="md">
-        <Group justify="space-between">
-          <Title order={4}>
-            {title.substring(0, 60) + threeDots}
-          </Title>
-        </Group>
-      </Card.Section>
-
-      <Group mt="xs">
-        <Button variant={"subtle"} className="w-full lg:mt-2 lg:ml-3 xl:mt-0 mt-3 text-green-500 border-0 py-2 px-6 focus:outline-hidden hover:text-green-600 rounded-sm" radius="lg">
-          Read More...
-        </Button>
-        {/* <ActionIcon variant="default" radius="md" size={36}>
-          <IconHeart size="1.1rem" className={classes.like} stroke={1.5} />
-        </ActionIcon> */}
-      </Group>
-    </Card>
-    
+    <Link
+      href={`/stories/${slug}`}
+      className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-gray-200/70 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-green-900/5"
+    >
+      <div className="aspect-[16/10] overflow-hidden bg-gray-100">
+        <img src={image} alt={title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+      </div>
+      <div className="flex flex-1 flex-col p-6">
+        <h3 className="line-clamp-2 text-lg font-semibold leading-snug text-gray-900 group-hover:text-green-800">
+          {title}
+        </h3>
+        <span className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-green-700">
+          Read More
+          <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+        </span>
+      </div>
     </Link>
   );
 }
