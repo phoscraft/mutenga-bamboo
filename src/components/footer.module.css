@@ -1,0 +1,43 @@
+/* Floating label for the subscribe email input.
+   `data-floating` is set on the label and input while the field is focused or filled. */
+.root {
+  position: relative;
+}
+
+.label {
+  position: absolute;
+  z-index: 2;
+  top: 0.4375rem;
+  left: var(--mantine-spacing-sm);
+  pointer-events: none;
+  color: var(--mantine-color-gray-5);
+  transition: transform 150ms ease, color 150ms ease, font-size 150ms ease;
+  transform: none;
+  font-size: var(--mantine-font-size-sm);
+  font-weight: 400;
+}
+
+.label[data-floating] {
+  color: var(--mantine-color-black);
+  transform: translate(calc(var(--mantine-spacing-sm) * -1), -1.75rem);
+  font-size: var(--mantine-font-size-xs);
+  font-weight: 500;
+}
+
+.required {
+  transition: opacity 150ms ease;
+  opacity: 0;
+}
+
+.label[data-floating] .required {
+  opacity: 1;
+}
+
+.input::placeholder {
+  transition: color 150ms ease;
+  color: transparent;
+}
+
+.input[data-floating]::placeholder {
+  color: var(--mantine-color-placeholder);
+}

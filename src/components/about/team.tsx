@@ -8,7 +8,7 @@ export default function OurTeam() {
   <div className="container px-5 py-24 mx-auto">
     <div className="flex flex-col text-center w-full mb-20">
       {/* <h1 className="sm:text-3xl text-2xl font-medium title-font mb-4 text-gray-900">Our Team</h1> */}
-      <Title color="dark">Our Team</Title>
+      <Title c="dark">Our Team</Title>
       <p className="lg:w-2/3 mx-auto leading-relaxed text-base">Meet the team behind Mutenga Bamboo</p>
     </div>
     <div className="flex flex-wrap -m-2">

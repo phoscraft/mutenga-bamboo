@@ -1,0 +1,39 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+/* Mantine's default `xs` breakpoint is 36em */
+@media (max-width: 35.99375em) {
+  .links {
+    display: none;
+  }
+}
+
+@media (min-width: 36em) {
+  .burger {
+    display: none;
+  }
+}
+
+.link {
+  display: block;
+  line-height: 1;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--mantine-radius-sm);
+  text-decoration: none;
+  color: var(--mantine-color-gray-7);
+  font-size: var(--mantine-font-size-md);
+  font-weight: 500;
+}
+
+.link:hover {
+  background-color: var(--mantine-color-green-1);
+}
+
+.linkActive,
+.linkActive:hover {
+  background-color: var(--mantine-color-green-2);
+}

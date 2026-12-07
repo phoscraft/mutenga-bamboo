@@ -72,7 +72,7 @@ export default function firstHeroHome() {
         size="md"
         styles={{
           root: { paddingRight: rem(14), height: rem(48) },
-          rightIcon: { marginLeft: rem(22) },
+          section: { marginLeft: rem(22) },
         }}
       >
         Inform Me
@@ -89,7 +89,7 @@ export default function firstHeroHome() {
         size="md"
         styles={{
           root: { paddingRight: rem(14), height: rem(48) },
-          rightIcon: { marginLeft: rem(22) },
+          section: { marginLeft: rem(22) },
         }}
       >Find Out More</Button>
                 </Link>
