@@ -81,7 +81,7 @@ export default function firstHeroHome() {
 
       
               <div className="mt-3 sm:mt-0 sm:ml-3">
-                <Link href='/contact' className="w-full flex items-center py-2 justify-center px-8  border border-transparent text-base font-medium rounded-md text-green-700 bg-green-100 hover:bg-green-200 md:py-2 md:text-lg md:px-5">
+                <Link href='/contact'>
                 <Button
         variant="light"
        className="flex items-center py-2 justify-center px-8  border border-transparent text-base font-medium rounded-md text-green-700 bg-green-100 hover:bg-green-200 md:py-2 md:text-lg md:px-5"
