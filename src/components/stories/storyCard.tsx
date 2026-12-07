@@ -40,7 +40,7 @@ export function StoryCard({ id, slug, image, title }: BadgeCardProps) {
       </Card.Section>
 
       <Group mt="xs">
-        <Button variant={"subtle"} className="w-full lg:mt-2 lg:ml-3 xl:mt-0 mt-3 text-green-500 border-0 py-2 px-6 focus:outline-none hover:text-green-600 rounded" radius="lg">
+        <Button variant={"subtle"} className="w-full lg:mt-2 lg:ml-3 xl:mt-0 mt-3 text-green-500 border-0 py-2 px-6 focus:outline-hidden hover:text-green-600 rounded-sm" radius="lg">
           Read More...
         </Button>
         {/* <ActionIcon variant="default" radius="md" size={36}>

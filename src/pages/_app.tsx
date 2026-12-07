@@ -1,7 +1,7 @@
 
 import type { AppProps } from 'next/app'
-// Mantine's styles load before globals.css so Tailwind classes keep overriding them
-import '@mantine/core/styles.css';
+// Mantine's layered styles; globals.css puts the mantine layer below Tailwind's
+import '@mantine/core/styles.layer.css';
 import '../styles/globals.css'
 import { MantineProvider } from '@mantine/core';
 import Header from '@/components/header';

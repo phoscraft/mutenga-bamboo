@@ -76,7 +76,7 @@ const Header = () => {
             
                 
               </nav>
-              <Link href='/contact' className="inline-flex items-center bg-green-100 border-0 py-1 px-3 focus:outline-none hover:bg-green-500 hover:text-white rounded text-base mt-4 md:mt-0"><span>
+              <Link href='/contact' className="inline-flex items-center bg-green-100 border-0 py-1 px-3 focus:outline-hidden hover:bg-green-500 hover:text-white rounded-sm text-base mt-4 md:mt-0"><span>
               <Button
         variant="light"
         rightSection={
@@ -84,7 +84,7 @@ const Header = () => {
             <IconArrowRight size="1.2rem" stroke={1.5} />
          
         }
-        className="inline-flex items-center bg-green-100 border-0 py-1 px-3 focus:outline-none hover:bg-green-500 hover:text-white rounded text-base mt-4 md:mt-0"
+        className="inline-flex items-center bg-green-100 border-0 py-1 px-3 focus:outline-hidden hover:bg-green-500 hover:text-white rounded-sm text-base mt-4 md:mt-0"
         radius="xl"
         size="md"
         color="dark"

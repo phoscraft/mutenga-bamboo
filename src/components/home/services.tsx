@@ -25,7 +25,7 @@ export default function Services() {
                             </div>
                             <h2 className="text-gray-900 text-lg title-font font-medium">Farming Bamboo</h2>
                         </div>
-                        <div className="flex-grow">
+                        <div className="grow">
                             <p className="leading-relaxed text-base">One of the best ways to fully understand plants it is to grow it observe it. At Mutenga Bamboo we grow bamboo</p>
                             <Link href="/contact" className="mt-3 text-green-500 inline-flex items-center">
                                 <span>Learn More
@@ -51,7 +51,7 @@ export default function Services() {
                             </div>
                             <h2 className="text-gray-900 text-lg title-font font-medium">Sourcing and Supply</h2>
                         </div>
-                        <div className="flex-grow">
+                        <div className="grow">
                             <p className="leading-relaxed text-base">Do you want some bamboo? We find it and supply it for you</p>
                             <Link href="/contact" className="mt-3 text-green-500 inline-flex items-center">
                                 <span>Learn More
@@ -82,7 +82,7 @@ export default function Services() {
                             <h2 className="text-gray-900 text-lg title-font font-medium">Production of Bamboo products
                             </h2>
                         </div>
-                        <div className="flex-grow">
+                        <div className="grow">
                             <p className="leading-relaxed text-base">We dont just speak about the commercialization of bamboo, we are walking the talk. Check out our shop</p>
                             <Link href="/shop" className="mt-3 text-green-500 inline-flex items-center">
                                 <span>Learn More
@@ -112,7 +112,7 @@ export default function Services() {
                             <h2 className="text-gray-900 text-lg title-font font-medium">Consultancy, Management, and
                                 Advisory Services</h2>
                         </div>
-                        <div className="flex-grow">
+                        <div className="grow">
                             <p className="leading-relaxed text-base">We provide consultancy, management and advisory services that suits your business needs </p>
                             <Link href="/contact" className="mt-3 text-green-500 inline-flex items-center">
                                 <span>Learn More
@@ -142,7 +142,7 @@ export default function Services() {
                             <h2 className="text-gray-900 text-lg title-font font-medium">Research and Training
                             </h2>
                         </div>
-                        <div className="flex-grow">
+                        <div className="grow">
                             <p className="leading-relaxed text-base">We are always finding many ways in which the bamboo
                                 can benefit the society. We also provide training.</p>
                             <Link href="/contact" className="mt-3 text-green-500 inline-flex items-center">

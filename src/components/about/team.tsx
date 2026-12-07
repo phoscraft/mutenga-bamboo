@@ -15,7 +15,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src={'/images/team/1.jpeg'}/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Rowen Meda</h2>
             <p className="text-gray-500  relative bottom-4">CEO and Founder</p>
           </div>
@@ -24,7 +24,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src={'/images/team/5.jpeg'}/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Farai Musendo</h2>
             <p className="text-gray-500  relative bottom-4">Co Founder</p>
           </div>
@@ -33,7 +33,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src={'/images/team/4.jpeg'}/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Lianda Meda</h2>
             <p className="text-gray-500  relative bottom-4">Director</p>
           </div>
@@ -42,7 +42,7 @@ export default function OurTeam() {
       {/* <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src={'/images/team/2.jpeg'}/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Beauty Chinyuku</h2>
             <p className="text-gray-500">Accountant</p>
           </div>
@@ -51,7 +51,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src={'/images/team/placeholder.png'}/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Denilson Mutasa</h2>
             <p className="text-gray-500 relative bottom-4">Production Engineering Mananger</p>
           </div>
@@ -60,7 +60,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src={'/images/team/3.jpeg'}/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Gamuchirai Taruwona</h2>
             <p className="text-gray-500  relative bottom-4">Enviromentalist</p>
           </div>
@@ -70,7 +70,7 @@ export default function OurTeam() {
       {/* <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src="https://dummyimage.com/94x94"/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Martin Eden</h2>
             <p className="text-gray-500">Software Engineer</p>
           </div>
@@ -79,7 +79,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src="https://dummyimage.com/98x98"/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Boris Kitua</h2>
             <p className="text-gray-500">UX Researcher</p>
           </div>
@@ -88,7 +88,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src="https://dummyimage.com/100x90"/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Atticus Finch</h2>
             <p className="text-gray-500">QA Engineer</p>
           </div>
@@ -97,7 +97,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src="https://dummyimage.com/104x94"/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Alper Kamu</h2>
             <p className="text-gray-500">System</p>
           </div>
@@ -106,7 +106,7 @@ export default function OurTeam() {
       <div className="p-2 lg:w-1/3 md:w-1/2 w-full">
         <div className="h-full flex items-center border-gray-200 border p-4 rounded-lg">
           <img alt="team" className="w-16 h-16 bg-gray-100 object-cover object-center shrink-0 rounded-full mr-4" src="https://dummyimage.com/108x98"/>
-          <div className="flex-grow">
+          <div className="grow">
             <h2 className="text-gray-900 title-font font-medium">Rodrigo Monchi</h2>
             <p className="text-gray-500">Product Manager</p>
           </div>

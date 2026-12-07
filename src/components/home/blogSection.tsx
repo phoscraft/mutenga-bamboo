@@ -8,7 +8,7 @@ export default function BlogSection() {
         <h1 className="text-3xl font-medium title-font text-gray-900 mb-12 text-center">News and Blog</h1>
       <div className="flex flex-wrap -m-4">
         <div className="p-4 md:w-1/3">
-          <div className="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden">
+          <div className="h-full border-2 border-gray-200/60 rounded-lg overflow-hidden">
             <img className="lg:h-48 md:h-36 w-full object-cover object-center" src={process.env.PUBLIC_URL + '/images/blog/bamboo.jpg'} alt="blog"/>
             <div className="p-6">
               <h2 className="tracking-widest text-xs title-font font-medium text-gray-400 mb-1">SUSTAINABILITY</h2>
@@ -37,7 +37,7 @@ export default function BlogSection() {
           </div>
         </div>
         <div className="p-4 md:w-1/3">
-          <div className="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden">
+          <div className="h-full border-2 border-gray-200/60 rounded-lg overflow-hidden">
             <img className="lg:h-48 md:h-36 w-full object-cover object-center" src={process.env.PUBLIC_URL + '/images/blog/floor.jpg'} alt="blog"/>
             <div className="p-6">
               <h2 className="tracking-widest text-xs title-font font-medium text-gray-400 mb-1">FLOORING</h2>
@@ -66,7 +66,7 @@ export default function BlogSection() {
           </div>
         </div>
         <div className="p-4 md:w-1/3">
-          <div className="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden">
+          <div className="h-full border-2 border-gray-200/60 rounded-lg overflow-hidden">
             <img className="lg:h-48 md:h-36 w-full object-cover object-center" src="//i0.wp.com/post.healthline.com/wp-content/uploads/2021/05/bamboo-shoots-shoot-food-1296x728-header.jpg?w=1575 750w" alt="blog"/>
             <div className="p-6">
               <h2 className="tracking-widest text-xs title-font font-medium text-gray-400 mb-1">HEALTH</h2>
