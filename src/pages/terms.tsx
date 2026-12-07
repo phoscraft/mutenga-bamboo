@@ -1,5 +1,6 @@
 import React from 'react'
 import Base from './base'
+import { PageHeader } from '@/components/ui'
 
 
 
@@ -7,17 +8,16 @@ export default function Terms() {
     return (
         <Base>
             <div id="terms">
-            <div className=" px-4 py-16 mx-auto sm:max-w-xl md:max-w-full lg:max-w-screen-xl md:px-24 lg:px-8 lg:py-20">
+            <PageHeader eyebrow="Legal" title="General terms and conditions">
+                General terms and conditions of delivery and payment of Mutenga Bamboo
+            </PageHeader>
+            <div className="prose prose-green mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:py-20">
            
                        
                             <div>
                                 <div>
-                                    <h2 className="max-w-lg mb-6 font-sans text-3xl font-bold leading-none tracking-tight text-gray-900 sm:text-4xl md:mx-auto" >
-                                        General terms and conditions</h2>
-                                    <h3 className="text-center text-gray-500" >General
-                                        terms and conditions of delivery and payment of Mutenga Bamboo</h3>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 1: APPLICABILITY</h2>
+                                        <h2>CLAUSE 1: APPLICABILITY</h2>
                                     <ol className="list-decimal">
                                         <li>These terms and conditions shall apply to all offers and to all purchase and
                                             sale agreements of Mutenga Bamboo,
@@ -42,7 +42,7 @@ export default function Terms() {
                                         </li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 2: AGREEMENTS</h2>
+                                        <h2>CLAUSE 2: AGREEMENTS</h2>
                                     <ol className="list-decimal">
                                         <li>Agreements shall only become binding on written confirmation by the user.
                                         </li>
@@ -54,7 +54,7 @@ export default function Terms() {
                                             have been confirmed by the user in writing.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 3: OFFERS</h2>
+                                        <h2>CLAUSE 3: OFFERS</h2>
                                     <ol className="list-decimal">
                                         <li>All offers, quotations, price lists, delivery periods etc. of the user shall
                                             be without obligation, unless they contain a period for acceptance. Should a
@@ -92,12 +92,12 @@ export default function Terms() {
                                             agreement.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 4: USING THIRD PARTIES&nbsp;</h2>
+                                        <h2>CLAUSE 4: USING THIRD PARTIES&nbsp;</h2>
                                     <p >If and insofar as this is required for the proper
                                         execution of the agreement, the user shall be entitled to have specific
                                         activities and/or deliveries carried out by third parties.</p>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 5: DELIVERY, DELIVERY PERIODS​</h2>
+                                        <h2>CLAUSE 5: DELIVERY, DELIVERY PERIODS​</h2>
                                     <ol className="list-decimal">
                                         <li>Stated delivery periods within which the goods must be delivered may never
                                             be regarded as fixed deadlines, unless the parties have expressly agreed
@@ -139,7 +139,7 @@ export default function Terms() {
                                             the other party before commencing the delivery.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 6: PROGRESS OF THE DELIVERY​</h2>
+                                        <h2>CLAUSE 6: PROGRESS OF THE DELIVERY​</h2>
                                     <ol className="list-decimal">
                                         <li>The user cannot be required to start delivering the goods until all the
                                             information required for this is in its possession and it has received any
@@ -153,7 +153,7 @@ export default function Terms() {
                                             latter, unless the parties have expressly agreed otherwise in writing.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 7: PACKAGING</h2>
+                                        <h2>CLAUSE 7: PACKAGING</h2>
                                     <ol className="list-decimal">
                                         <li>The reusable packaging in which the goods are delivered shall remain the
                                             property of the user and may not be used by the other party for purposes
@@ -170,7 +170,7 @@ export default function Terms() {
                                             not be taken back.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 8: COMPLAINTS AND RETURNS​</h2>
+                                        <h2>CLAUSE 8: COMPLAINTS AND RETURNS​</h2>
                                     <ol className="list-decimal">
                                         <li>The other party shall be obliged to check the goods immediately on taking
                                             delivery thereof. Should the other party discover visible defects,
@@ -212,7 +212,7 @@ export default function Terms() {
                                             provisions of clause 9.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 9: LIABILITY AND GUARANTEE​</h2>
+                                        <h2>CLAUSE 9: LIABILITY AND GUARANTEE​</h2>
                                     <ol className="list-decimal">
                                         <li>The user shall discharge its task as may be expected of a company in its
                                             line of business, but accepts no liability whatsoever for loss, damage or
@@ -261,7 +261,7 @@ export default function Terms() {
                                             by or on behalf of the other party.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 10: PAYMENT&nbsp;​</h2>
+                                        <h2>CLAUSE 10: PAYMENT&nbsp;​</h2>
                                     <ol className="list-decimal">
                                         <li>Payment must be made within 30 days of the date of invoice, unless the
                                             parties have expressly agreed otherwise in writing.</li>
@@ -306,7 +306,7 @@ export default function Terms() {
                                             apply to agreements concluded with the consumer.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 11: RETENTION OF TITLE&nbsp;​</h2>
+                                        <h2>CLAUSE 11: RETENTION OF TITLE&nbsp;​</h2>
                                     <ol className="list-decimal">
                                         <li>The user shall retain ownership of the goods delivered and to be delivered
                                             until the other party has fulfilled its payment obligations vis-à-vis the
@@ -325,7 +325,7 @@ export default function Terms() {
                                             subject to the retention of title pursuant to this clause.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 12: PLEDGE/WARRANTAGE</h2>
+                                        <h2>CLAUSE 12: PLEDGE/WARRANTAGE</h2>
                                     <p >Up to the time at which the other party has fulfilled
                                         all its payment obligations vis-à-vis the user in this regard, the other party
                                         shall not be entitled to give the delivered goods to third parties as security
@@ -338,7 +338,7 @@ export default function Terms() {
                                         prejudice to the right of the user to claim compensation for loss or damage,
                                         lost profit and interest.</p>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 13: BANKRUPTCY, LOSS OF POWER TO DISPOSE OF PROPERTY and
+                                        <h2>CLAUSE 13: BANKRUPTCY, LOSS OF POWER TO DISPOSE OF PROPERTY and
                                             suchlike​</h2>
                                     <p >Without prejudice to the provisions of the other
                                         clauses of these terms and conditions, the agreement concluded between the other
@@ -350,7 +350,7 @@ export default function Terms() {
                                         thereof in any other way, unless the receiver or administrator acknowledges the
                                         obligations arising from the agreement as estate debt.</p>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 14: FORCE MAJEURE​</h2>
+                                        <h2>CLAUSE 14: FORCE MAJEURE​</h2>
                                     <ol className="list-decimal">
                                         <li>Should the user be unable to fulfil its obligations pursuant to the
                                             agreement concluded with the other party and this is due to non-attributable
@@ -374,7 +374,7 @@ export default function Terms() {
                                             brought in by the user for the execution of the obligation.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 15: DISSOLUTION, CANCELLATION/TERMINATION</h2>
+                                        <h2>CLAUSE 15: DISSOLUTION, CANCELLATION/TERMINATION</h2>
                                     <ol className="list-decimal">
                                         <li>A.&nbsp;&nbsp; &nbsp;The other party waives all rights to dissolve the
                                             agreement pursuant to article 6:265 ff. Dutch Civil Code or other statutory
@@ -402,7 +402,7 @@ export default function Terms() {
                                         <li>Amounts already paid by the other party shall not be refunded.</li>
                                     </ol>
                                     
-                                        <h2 className="font-bold text-md pt-5 pb-3">CLAUSE 16: APPLICABLE LAW/COMPETENT COURT</h2>
+                                        <h2>CLAUSE 16: APPLICABLE LAW/COMPETENT COURT</h2>
                                     <ol className="list-decimal">
                                         <li>The agreement concluded between the user and the other party shall be
                                             subject exclusively to Dutch law. Disputes that arise from the agreement
