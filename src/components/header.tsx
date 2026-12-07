@@ -1,23 +1,10 @@
-//import liraries
-import React, { Component, useState } from 'react';
-import AppLogo from './appLogo';
+import React from 'react';
 import Link from 'next/link';
-
-import { Button, rem, Group } from '@mantine/core';
-import classes from './header.module.css';
+import { useRouter } from 'next/router';
 import { useDisclosure } from '@mantine/hooks';
 
-import { IconArrowRight } from '@tabler/icons-react';
-import { useRouter } from 'next/router';
-
-
-
-
-
-interface HeaderSimpleProps {
-  links: { link: string; label: string }[];
-}
-
+import AppLogo from './appLogo';
+import { ArrowRightIcon, Container, buttonClass } from './ui';
 
 const linksList = [
   { link: '/', label: 'Home' },
@@ -28,84 +15,97 @@ const linksList = [
   { link: '/celebrations', label: 'World Bamboo Day' },
 ];
 
+function isActive(pathname: string, link: string) {
+  return link === '/' ? pathname === '/' : pathname === link || pathname.startsWith(`${link}/`);
+}
 
-
-// create a component
 const Header = () => {
+  const { pathname } = useRouter();
+  const [opened, { toggle, close }] = useDisclosure(false);
 
-  const router = useRouter()
-  const [active, setActive] = useState('Home');
-  const [opened, { toggle }] = useDisclosure(false);
+  return (
+    <header className="sticky top-0 z-50 border-b border-gray-200/70 bg-white/80 backdrop-blur-md supports-[backdrop-filter]:bg-white/70">
+      <Container className="flex h-16 items-center justify-between gap-6 lg:h-20">
+        <Link href="/" className="flex items-center gap-3" onClick={close}>
+          <AppLogo />
+          <span className="whitespace-nowrap text-lg font-bold tracking-tight text-green-800">Mutenga Bamboo</span>
+        </Link>
 
-
-
-  const links = linksList.map((item) => (
-    <a
-      className={active === item.label ? `${classes.link} ${classes.linkActive}` : classes.link}
-      // className="mr-5 hover:border-b-2 hover:text-green- border-green-500 px-3"
-      href={item.link}
-      key={item.label}
-      onClick={(event) => {
-        event.preventDefault();
-        router.push(item.link)
-        setActive(item.label);
-       
-      }}
-    >
-      <span>{item.label}</span>
-    </a>
-  ));
-
-  
-    return (
-        <div className="Header bg-gray-50">
-            <header className="text-gray-600 body-font">
-            <div className="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
-              <a className="flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0">
-              <AppLogo />
-                <span className="ml-3 text-xl text-green-500">Mutenga Bamboo</span>
-              </a>
-              
-              <nav className="md:ml-auto md:mr-auto flex flex-wrap items-center text-base justify-center">
-
-
-              <Group gap={5} className={classes.links}>
-        {links}
-      </Group>
-                
-            
-                
-              </nav>
-              <Link href='/contact'><span>
-              <Button
-        variant="light"
-        rightSection={
-         
-            <IconArrowRight size="1.2rem" stroke={1.5} />
-         
-        }
-        className="inline-flex items-center bg-green-100 border-0 py-1 px-3 focus:outline-hidden hover:bg-green-500 hover:text-white rounded-sm text-base mt-4 md:mt-0"
-        radius="xl"
-        size="md"
-        color="dark"
-        styles={{
-          root: { paddingRight: rem(14), height: rem(48) },
-          section: { marginLeft: rem(22) },
-        }}
-      >
-        Get In Touch
-      </Button>
-              
-    
-              </span>
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
+          {linksList.map((item) => {
+            const active = isActive(pathname, item.link);
+            return (
+              <Link
+                key={item.label}
+                href={item.link}
+                aria-current={active ? 'page' : undefined}
+                className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${
+                  active ? 'bg-green-100 text-green-800' : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900'
+                }`}
+              >
+                {item.label}
               </Link>
-            </div>
-          </header>
+            );
+          })}
+        </nav>
 
+        <div className="flex items-center gap-2">
+          <span className="hidden sm:block">
+            <Link href="/contact" className={buttonClass('primary', 'px-5 py-2.5')}>
+              Get In Touch
+              <ArrowRightIcon />
+            </Link>
+          </span>
 
+          <button
+            type="button"
+            onClick={toggle}
+            aria-expanded={opened}
+            aria-controls="mobile-menu"
+            aria-label={opened ? 'Close menu' : 'Open menu'}
+            className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-0 bg-transparent text-gray-700 hover:bg-gray-100 lg:hidden"
+          >
+            <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" strokeWidth={1.75} stroke="currentColor" aria-hidden="true">
+              {opened ? (
+                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+              ) : (
+                <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+              )}
+            </svg>
+          </button>
         </div>
-    );
-};
+      </Container>
 
+      {opened && (
+        <div id="mobile-menu" className="border-t border-gray-200/70 bg-white lg:hidden">
+          <Container className="py-4">
+            <nav className="flex flex-col gap-1" aria-label="Mobile">
+              {linksList.map((item) => {
+                const active = isActive(pathname, item.link);
+                return (
+                  <Link
+                    key={item.label}
+                    href={item.link}
+                    onClick={close}
+                    aria-current={active ? 'page' : undefined}
+                    className={`rounded-xl px-4 py-3 text-base font-medium ${
+                      active ? 'bg-green-100 text-green-800' : 'text-gray-700 hover:bg-gray-100'
+                    }`}
+                  >
+                    {item.label}
+                  </Link>
+                );
+              })}
+            </nav>
+            <Link href="/contact" onClick={close} className={buttonClass('primary', 'mt-4 w-full sm:hidden')}>
+              Get In Touch
+              <ArrowRightIcon />
+            </Link>
+          </Container>
+        </div>
+      )}
+    </header>
+  );
+};
 
 export default Header;
