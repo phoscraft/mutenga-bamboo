@@ -1,3 +1,16 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Tailwind's preflight is disabled, so links would get the browser's default
+   blue underline. Next's <Link> always renders an <a>, so reset it the way
+   preflight would. Markdown story content keeps normal link styling. */
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+.story-content a {
+  color: revert;
+  text-decoration: revert;
+}

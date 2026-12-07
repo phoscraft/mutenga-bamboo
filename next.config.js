@@ -1,9 +1,13 @@
 /** @type {import('next').NextConfig} */
 module.exports = {
   reactStrictMode: true,
-  swcMinify: true,
   images: {
-    domains: ['localhost', 'mutengabamboo.co.zw']
+    remotePatterns: [
+      { protocol: 'http', hostname: 'localhost' },
+      { protocol: 'https', hostname: 'localhost' },
+      { protocol: 'http', hostname: 'mutengabamboo.co.zw' },
+      { protocol: 'https', hostname: 'mutengabamboo.co.zw' }
+    ]
   },
   compiler: {
     styledComponents: {
