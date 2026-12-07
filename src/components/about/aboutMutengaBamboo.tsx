@@ -70,9 +70,9 @@ uses and Mutenga Bamboo will explore ways to add value to this magic plant.
       </div>
     </div>
     <div className="grid grid-cols-2 gap-5">
-      <img className="object-cover w-full h-56 col-span-2 rounded shadow-lg" src="https://images.pexels.com/photos/221012/pexels-photo-221012.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
-      <img className="object-cover w-full h-48 rounded shadow-lg" src="https://images.pexels.com/photos/957024/forest-trees-perspective-bright-957024.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="" />
-      <img className="object-cover w-full h-48 rounded shadow-lg" src="https://images.pexels.com/photos/87651/earth-blue-planet-globe-planet-87651.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
+      <img className="object-cover w-full h-56 col-span-2 rounded-sm shadow-lg" src="https://images.pexels.com/photos/221012/pexels-photo-221012.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
+      <img className="object-cover w-full h-48 rounded-sm shadow-lg" src="https://images.pexels.com/photos/957024/forest-trees-perspective-bright-957024.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="" />
+      <img className="object-cover w-full h-48 rounded-sm shadow-lg" src="https://images.pexels.com/photos/87651/earth-blue-planet-globe-planet-87651.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
     </div>
   </div>
 </div>

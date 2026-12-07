@@ -76,10 +76,10 @@ uses and Mutenga Bamboo will explore ways to add value to this magic plant.
   </div>
 </div>
 <div className="grid grid-cols-2 gap-5">
-  <img className="object-cover w-full h-56 col-span-2 rounded shadow-lg" src="https://images.pexels.com/photos/3060703/pexels-photo-3060703.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
+  <img className="object-cover w-full h-56 col-span-2 rounded-sm shadow-lg" src="https://images.pexels.com/photos/3060703/pexels-photo-3060703.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
   
-  <img className="object-cover w-full h-48 rounded shadow-lg" src="https://images.pexels.com/photos/405034/pexels-photo-405034.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
-  <img className="object-cover w-full h-48 rounded shadow-lg" src="https://images.pexels.com/photos/248812/pexels-photo-248812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
+  <img className="object-cover w-full h-48 rounded-sm shadow-lg" src="https://images.pexels.com/photos/405034/pexels-photo-405034.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
+  <img className="object-cover w-full h-48 rounded-sm shadow-lg" src="https://images.pexels.com/photos/248812/pexels-photo-248812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="" />
 </div>
 </div>
 </div>
@@ -98,7 +98,7 @@ It is time to plant bamboo, and not simply use it.
   </div>
   <div className="mx-auto lg:max-w-2xl">
     <div className="relative w-full transition-shadow duration-300 hover:shadow-xl">
-    <iframe className="object-cover w-full h-56 rounded shadow-lg sm:h-64 md:h-80 lg:h-96" src="https://www.youtube-nocookie.com/embed/ptb3IusCy38?controls=0" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+    <iframe className="object-cover w-full h-56 rounded-sm shadow-lg sm:h-64 md:h-80 lg:h-96" src="https://www.youtube-nocookie.com/embed/ptb3IusCy38?controls=0" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
      
     </div>
   </div>

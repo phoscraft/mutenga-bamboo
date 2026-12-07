@@ -41,9 +41,11 @@ export function StoryDetail({post}: { post: BlogPost}){
        <Divider my="sm" />
        <Title order={1}>{ post.title }</Title>
 
+       <div className="story-content">
        <ReactMarkdown remarkPlugins={[gfm]}>
         { postContent }
        </ReactMarkdown>
+       </div>
 
          <StoryPostBy date={formatPostDate(post.updated_at)}/>
 

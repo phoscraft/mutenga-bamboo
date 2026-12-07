@@ -4,7 +4,8 @@ import AppLogo from './appLogo'
 import axios from 'axios'
 import Link from 'next/link'
 
-import {Button, rem, TextInput, createStyles} from '@mantine/core'
+import {Button, TextInput} from '@mantine/core'
+import classes from './footer.module.css'
 
 
 const pageLinks = [
@@ -65,49 +66,14 @@ let shopLinks = [
 
 
 
-const useStyles = createStyles((theme, { floating }: any) => ({
-  root: {
-    position: 'relative',
-  },
 
-  label: {
-    position: 'absolute',
-    zIndex: 2,
-    top: rem(7),
-    left: theme.spacing.sm,
-    pointerEvents: 'none',
-    color: floating
-      ? theme.colorScheme === 'dark'
-        ? theme.white
-        : theme.black
-      : theme.colorScheme === 'dark'
-      ? theme.colors.dark[3]
-      : theme.colors.gray[5],
-    transition: 'transform 150ms ease, color 150ms ease, font-size 150ms ease',
-    transform: floating ? `translate(-${theme.spacing.sm}, ${rem(-28)})` : 'none',
-    fontSize: floating ? theme.fontSizes.xs : theme.fontSizes.sm,
-    fontWeight: floating ? 500 : 400,
-  },
-
-  required: {
-    transition: 'opacity 150ms ease',
-    opacity: floating ? 1 : 0,
-  },
-
-  input: {
-    '&::placeholder': {
-      transition: 'color 150ms ease',
-      color: !floating ? 'transparent' : undefined,
-    },
-  },
-}));
 
 
 export default function Footer() {
 
   const [focused, setFocused] = useState(false);
   const [value, setValue] = useState('');
-  const { classes } = useStyles({ floating: value.trim().length !== 0 || focused });
+  const floating = value.trim().length !== 0 || focused;
 
 
   const [email, setEmail] = useState("")
@@ -208,7 +174,7 @@ export default function Footer() {
           <div className="flex xl:flex-nowrap md:flex-nowrap lg:flex-wrap flex-wrap justify-center items-end md:justify-start">
             <div className="relative w-40 sm:w-auto xl:mr-4 lg:mr-0 sm:mr-4 mr-2">
               {/* <label for="footer-field" className="leading-7 text-sm text-gray-600">Email</label> */}
-              {/* <input value={email} onChange={(event) => setEmail(event.target.value)} type="text" id="footer-field" name="footer-field" className="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:bg-transparent focus:ring-2 focus:ring-green-200 focus:border-green-500 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"/> */}
+              {/* <input value={email} onChange={(event) => setEmail(event.target.value)} type="text" id="footer-field" name="footer-field" className="w-full bg-gray-100/50 rounded-sm border border-gray-300 focus:bg-transparent focus:ring-2 focus:ring-green-200 focus:border-green-500 text-base outline-hidden text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"/> */}
 
 
               <TextInput
@@ -222,12 +188,14 @@ export default function Footer() {
       onBlur={() => setFocused(false)}
       mt="md"
       autoComplete="nope"
+      data-floating={floating || undefined}
+      labelProps={{ 'data-floating': floating || undefined }}
     />
             </div>
 
 
 
-      <Button className="lg:mt-2 lg:ml-3 xl:mt-0 mt-3 inline-flex text-white bg-green-500 border-0 py-2 px-6 focus:outline-none hover:bg-green-600 rounded" radius="lg" onClick={handleSubscribe}>
+      <Button className="lg:mt-2 lg:ml-3 xl:mt-0 mt-3 inline-flex text-white bg-green-500 border-0 py-2 px-6 focus:outline-hidden hover:bg-green-600 rounded-sm" radius="lg" onClick={handleSubscribe}>
           <span>Subscribe</span>
         </Button>
 
